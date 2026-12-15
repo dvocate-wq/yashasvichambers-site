@@ -225,3 +225,9 @@ ol.quiet b{color:var(--ivory);font-weight:600}
 .also{margin:30px 0 0;max-width:none;color:var(--soft);font-size:16.5px}
 .also .more{margin-left:6px;white-space:nowrap}
 .prac .label{margin-bottom:12px}
+
+/* v5: line up the Services drop-down with the other menu items */
+nav{align-items:center}
+.dd{display:flex;align-items:center}
+.dd>a{display:block}
+.also .more+.more{margin-left:14px}
