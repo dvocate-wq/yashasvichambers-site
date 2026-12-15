@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact</title>
+<meta name="claude:search" content="Contact page of a law chambers in Chandigarh, India, with a navy title band, the email address set large with a copy button, a panel of contact details, an enquiry form and a checklist of what helps in a first message. Also a get in touch page.">
+<meta name="description" content="Contact Yashasvi Chambers, Chandigarh, at legal@yashasvichambers.com or through the enquiry form.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="index.html"><img src="img/seal.png" alt="" width="44" height="44"><span><b>Yashasvi Chambers</b><small>Advocates &middot; Chandigarh</small></span></a><nav aria-label="Main"><a href="index.html">Home</a><div class="dd"><a href="services.html" aria-haspopup="true">Services <span aria-hidden="true">&#9662;</span></a><div class="menu"><a href="services.html#armed-forces">Armed Forces Tribunal</a><a href="services.html#writs">Writ and constitutional matters</a><a href="services.html#consumer">Consumer and real estate</a><a href="services.html#family">Family and matrimonial</a><a href="services.html#criminal">Criminal complaints and trials</a><a href="services.html#rti">Right to information</a><a href="services.html#notices">Legal notices</a><a href="services.html#cross-border">Cross-Border Matters</a></div></div><a href="the-chambers.html">The Chambers</a><a href="contact.html" aria-current="page">Contact</a></nav></div></header>
+<main>
+<section class="pagehead band"><div class="wrap"><div><h1>Contact</h1><p>A short email or the enquiry form is the best way to begin.</p></div><img src="img/seal.png" alt="" width="112" height="112"></div></section>
+<section class="band"><div class="wrap two">
+<div>
+<h2>By email</h2>
+<p><a class="mail" href="mailto:legal@yashasvichambers.com">legal@yashasvichambers.com</a></p>
+<p><button class="copy" id="copy" type="button">Copy address</button></p>
+<div class="card" style="margin-top:28px"><dl>
+<dt>Chambers</dt><dd>Yashasvi Chambers, Chandigarh, India</dd>
+<dt>Email</dt><dd>legal@yashasvichambers.com</dd>
+<dt>Languages</dt><dd>English, Hindi and Punjabi</dd>
+</dl></div>
+</div>
+<div>
+<h2>Send an enquiry</h2>
+<form class="enq" id="enq" action="https://formsubmit.co/legal@yashasvichambers.com" method="POST">
+<input type="hidden" name="_subject" value="Website enquiry, Yashasvi Chambers">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://yashasvichambers.com/thanks.html">
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required>
+<label for="f-org">Organisation <span>(optional)</span></label><input id="f-org" name="organisation" type="text" autocomplete="organization">
+<label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required>
+<label for="f-phone">Phone <span>(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
+<label for="f-work">Nature of the matter</label><select id="f-work" name="matter"><option>Armed Forces Tribunal</option><option>Writ and constitutional matters</option><option>Consumer and real estate</option><option>Family and matrimonial</option><option>Criminal complaints and trials</option><option>Right to information</option><option>Legal notice, sending or replying</option><option>Cross-Border Matters</option><option>Something else</option></select>
+<label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="6" required></textarea>
+<p class="note">Please do not send documents or confidential details at this stage.</p>
+<button class="btn" type="submit">Send enquiry</button>
+<p class="sent" id="sent" role="status"></p>
+</form>
+<h2 style="margin-top:44px">What helps in a first message</h2>
+<ul class="check">
+<li>A short description of the matter</li>
+<li>The court, tribunal or authority, and any case number</li>
+<li>The next date fixed, or any deadline</li>
+<li>The best way and time to reach you</li>
+</ul>
+</div>
+</div></section>
+<script>{const f=document.getElementById('enq');if(!/yashasvichambers\.com$/.test(location.hostname))f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').textContent='This is a preview, so nothing was sent. On the live site this form delivers to legal@yashasvichambers.com.'});const b=document.getElementById('copy');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('legal@yashasvichambers.com');b.textContent='Copied'}catch(e){b.textContent='Select and copy the address above'}setTimeout(()=>b.textContent='Copy address',2500)})}</script>
+</main>
+<footer class="band"><div class="wrap">
+<div><div class="flogo"><img src="img/seal.png" alt="" width="52" height="52"><b>Yashasvi Chambers</b></div><p>A litigation practice in Chandigarh, appearing before the Punjab and Haryana High Court, the Armed Forces Tribunal and the courts and commissions of the region.</p></div>
+<div><b>Pages</b><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="the-chambers.html">The Chambers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><b>Write to us</b><ul><li><a href="mailto:legal@yashasvichambers.com">legal@yashasvichambers.com</a></li><li>Chandigarh, India</li></ul></div>
+<div class="fine"><p>The contents of this website are for general information only and do not constitute legal advice or solicitation. <a href="#" id="discshow">Read the disclaimer</a>.</p><p>&copy; 2026 Yashasvi Chambers</p></div>
+</div></footer>
+<div class="disc" id="disc" role="dialog" aria-modal="false" aria-labelledby="disch" hidden><div class="wrap"><div class="disctext"><b id="disch">Disclaimer</b>
+<p>The rules of the Bar Council of India do not permit advocates to solicit work or advertise. By clicking "I agree" below, you acknowledge that:</p>
+<ul>
+<li>you are seeking information about Yashasvi Chambers of your own accord, and there has been no advertisement, solicitation, invitation or inducement of any kind from the Chambers or its members;</li>
+<li>the information on this website is provided only on your request, for general information, and is not legal advice;</li>
+<li>visiting this website, or writing to the Chambers through it, does not create an advocate and client relationship;</li>
+<li>the Chambers is not liable for any action taken on the basis of material on this website, and you should seek independent legal advice on your own matter;</li>
+<li>information sent through this website before an engagement is agreed should not include confidential material.</li>
+</ul></div><button type="button" class="btn" id="discok">I agree</button></div></div>
+<script>(function(){var d=document.getElementById("disc"),k="yc-disc";function show(){d.hidden=false}try{if(!localStorage.getItem(k))show()}catch(e){show()}document.getElementById("discok").onclick=function(){d.hidden=true;try{localStorage.setItem(k,"1")}catch(e){}};var s=document.getElementById("discshow");if(s)s.onclick=function(e){e.preventDefault();show()}})();</script>
+</body>
+</html>
