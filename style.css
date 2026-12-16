@@ -276,3 +276,8 @@ ul.refs li{margin:0 0 6px}
 .ind .upd .cite[lang=en],.ind ul.refs{font-family:"Source Sans 3",system-ui,sans-serif}
 .ind .upd h1{line-height:1.35}
 @media(max-width:700px){.lang{margin-left:0}}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:36px 0 8px;padding-top:18px;border-top:1px solid var(--line)}
+.share .sh-l{font-size:.9rem;color:var(--soft);margin-right:4px}
+.share .sh{font:inherit;font-size:.88rem;color:var(--link);background:none;border:1px solid var(--line);padding:7px 12px;text-decoration:none;cursor:pointer;line-height:1.2}
+.share .sh:hover{border-color:var(--gold)}
+.share .sh[hidden]{display:none}
