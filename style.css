@@ -281,3 +281,7 @@ ul.refs li{margin:0 0 6px}
 .share .sh{font:inherit;font-size:.88rem;color:var(--link);background:none;border:1px solid var(--line);padding:7px 12px;text-decoration:none;cursor:pointer;line-height:1.2}
 .share .sh:hover{border-color:var(--gold)}
 .share .sh[hidden]{display:none}
+.comments{margin:30px 0 10px}
+.comments h2{font-size:clamp(22px,2.4vw,28px);margin:0 0 8px}
+.comments .cm-note{font-size:.92rem;color:var(--soft);margin:0 0 14px}
+#graphcomment{min-height:300px}
