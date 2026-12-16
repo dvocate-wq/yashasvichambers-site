@@ -285,3 +285,13 @@ ul.refs li{margin:0 0 6px}
 .comments h2{font-size:clamp(22px,2.4vw,28px);margin:0 0 8px}
 .comments .cm-note{font-size:.92rem;color:var(--soft);margin:0 0 14px}
 #graphcomment{min-height:300px}
+
+/* v8: justified article text */
+.upd.note p,.upd.note li,.faq>.wrap>p,.faq li:not(.toc li){text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:7 3 3;overflow-wrap:break-word}
+.upd.note p,.faq>.wrap>p{line-height:1.72;margin:0 0 1.1em;max-width:72ch}
+.upd.note ul,.upd.note ol,.faq>.wrap>ul,.faq>.wrap>ol{max-width:72ch;padding-left:1.3em;margin:0 0 1.1em}
+.upd.note li,.faq>.wrap li{line-height:1.65;margin:0 0 .45em}
+.upd.note .kicker,.upd.note .cite,.upd.note .crumbs,.upd.note .share,.upd.note .comments,.upd.note .comments p,.upd.note ul.refs li,.faq .toc li,.faq .fineprint{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+.upd.note .means{max-width:72ch;padding:12px 16px}
+.upd.note h1,.faq h2{text-wrap:balance}
+@media (max-width:560px){.upd.note p,.upd.note li,.faq>.wrap>p,.faq li{text-align:left}}
