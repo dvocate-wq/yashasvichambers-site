@@ -251,3 +251,6 @@ nav{align-items:center}
 .card p{margin:0 0 6px}.card .more a{font-size:.9rem}
 .none{opacity:.7;font-style:italic}
 .fineprint{font-size:.9rem;opacity:.8;max-width:820px}
+h2.refs{font-size:1.05rem;margin:28px 0 8px}
+ul.refs{font-size:.92rem;padding-left:18px}
+ul.refs li{margin:0 0 6px}
