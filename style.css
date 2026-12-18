@@ -144,7 +144,9 @@ nav a{padding:10px 9px;font-size:15.5px}
 .dd .menu{display:none;position:absolute;left:0;top:100%;min-width:290px;background:var(--navy);border:1px solid rgba(201,165,90,.5);padding:6px 0;z-index:9}
 .dd .menu a{display:block;padding:10px 16px;border:0;font-size:15.5px}
 .dd .menu a:hover{background:#2a3858}
-.dd:hover .menu,.dd:focus-within .menu{display:block}
+.dd:focus-within .menu,.dd.open .menu{display:block}
+@media(hover:hover){.dd:hover .menu{display:block}}
+.dd.shut .menu{display:none!important}
 @media(max-width:700px){.dd .menu{position:fixed;left:16px;right:16px;top:auto;min-width:0}}
 
 /* enquiry form */
